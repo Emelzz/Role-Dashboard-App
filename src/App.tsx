@@ -14,7 +14,7 @@ import AppLayout from "./layouts/AppLayout";
 function App() {
   return (
     <AuthProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/Role-Dashboard-App">
         <Routes>
           <Route path="/login" element={<Login />} />
 
